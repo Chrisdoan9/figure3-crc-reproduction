@@ -43,4 +43,4 @@ labels are identical):
 ---
 
 - Code/methods: 10x Genomics — https://github.com/10XGenomics/HumanColonCancer_VisiumHD
-- Data: GEO **GSE280318**; 10x Genomics Human CRC Visium HD dataset.
+- Data: GEO **GSE280318**.
