@@ -1,0 +1,20 @@
+# --- Proprietary 10x Genomics code/data and raw inputs — never commit ---
+*.h5
+*.parquet
+*.csv.gz
+*.tif
+*.tiff
+*.pdf
+VisiumHD/
+MetaData/
+HumanColonCancer_VisiumHD/
+AuxFunctions.R
+Figure_3.R
+
+# --- R session cruft ---
+.Rhistory
+.RData
+.Rproj.user/
+
+# --- OS cruft ---
+.DS_Store
